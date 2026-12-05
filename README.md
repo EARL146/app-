@@ -1,4 +1,5 @@
 # BurgerBites
+This project is open-source and free to use under the MIT License.
 
 BurgerBites is a Flutter ordering app with a PHP/MySQL API. The local working copy uses AMPPS database `burger_bites` (displayed as `Burger_Bites`) with seven core tables and a restricted API account. Local credentials are kept in ignored `backend/.env`. The app is not production-ready.
 
